@@ -97,7 +97,7 @@ export default function App() {
           Hi, I'm <span className={theme.heading}>Vishal Trivedi</span>
           <br className="hidden md:block" />
           <span className="block mt-2 md:inline md:mt-0 bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">
-            full stack .Net & AI Engineer
+            Full Stack .Net & AI Engineer
           </span>
         </h1>
 
