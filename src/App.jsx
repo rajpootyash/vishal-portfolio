@@ -105,6 +105,12 @@ export default function App() {
           Pioneering the integration of LLMs and agent-based AI into enterprise platforms.
         </p>
 
+        <div className="flex items-center justify-center mb-8 z-10">
+          <div className="w-44 h-44 rounded-full overflow-hidden border-4 border-cyan-400/30 shadow-2xl">
+            <img src="/Vishal.jpeg" alt="Vishal Trivedi" className="w-full h-full object-cover" />
+          </div>
+        </div>
+
         <div className="flex flex-col sm:flex-row w-full sm:w-auto gap-4 z-10 px-4 sm:px-0">
           <a href="#projects" className={`px-8 py-3.5 sm:py-3 font-semibold rounded-lg transition-all flex items-center justify-center gap-2 ${isDark ? 'bg-white text-slate-950 hover:bg-slate-200' : 'bg-slate-900 text-white hover:bg-slate-800 hover:shadow-lg'}`}>
             View My Work <ChevronRight className="w-4 h-4" />
@@ -176,8 +182,8 @@ export default function App() {
             <button
               onClick={() => setActiveTab('enterprise')}
               className={`px-4 sm:px-6 py-3 sm:py-2.5 rounded-lg text-sm sm:text-base font-medium transition-all ${activeTab === 'enterprise'
-                  ? (isDark ? 'bg-slate-800 text-white shadow-sm' : 'bg-white text-slate-900 shadow-sm border border-slate-200')
-                  : (isDark ? 'text-slate-400 hover:text-white' : 'text-slate-600 hover:text-slate-900')
+                ? (isDark ? 'bg-slate-800 text-white shadow-sm' : 'bg-white text-slate-900 shadow-sm border border-slate-200')
+                : (isDark ? 'text-slate-400 hover:text-white' : 'text-slate-600 hover:text-slate-900')
                 }`}
             >
               Enterprise Systems
@@ -185,8 +191,8 @@ export default function App() {
             <button
               onClick={() => setActiveTab('ai')}
               className={`px-4 sm:px-6 py-3 sm:py-2.5 mt-1 sm:mt-0 rounded-lg text-sm sm:text-base font-medium transition-all ${activeTab === 'ai'
-                  ? (isDark ? 'bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 text-cyan-400 shadow-sm border border-cyan-500/20' : 'bg-gradient-to-r from-indigo-50 to-cyan-50 text-cyan-700 shadow-sm border border-cyan-200')
-                  : (isDark ? 'text-slate-400 hover:text-white' : 'text-slate-600 hover:text-slate-900')
+                ? (isDark ? 'bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 text-cyan-400 shadow-sm border border-cyan-500/20' : 'bg-gradient-to-r from-indigo-50 to-cyan-50 text-cyan-700 shadow-sm border border-cyan-200')
+                : (isDark ? 'text-slate-400 hover:text-white' : 'text-slate-600 hover:text-slate-900')
                 }`}
             >
               AI & LLM Platforms
@@ -457,8 +463,8 @@ function ContactPill({ icon, text, href, isDark }) {
   );
 
   const baseClasses = `flex items-center justify-center gap-2 px-4 py-3 sm:py-2 border rounded-xl sm:rounded-full text-sm font-medium transition-all duration-300 ${isDark
-      ? 'bg-slate-900 border-slate-800 text-slate-300 hover:bg-slate-800 hover:text-white hover:border-slate-700'
-      : 'bg-white border-slate-200 text-slate-700 shadow-sm hover:bg-slate-50 hover:text-slate-900 hover:border-slate-400'
+    ? 'bg-slate-900 border-slate-800 text-slate-300 hover:bg-slate-800 hover:text-white hover:border-slate-700'
+    : 'bg-white border-slate-200 text-slate-700 shadow-sm hover:bg-slate-50 hover:text-slate-900 hover:border-slate-400'
     }`;
 
   if (href) {
