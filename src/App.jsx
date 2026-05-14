@@ -22,6 +22,7 @@ export default function App() {
   };
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
+  const profileImage = new URL('/Vishal.jpeg', import.meta.url).href;
 
   return (
     // overflow-x-hidden prevents background blurs from breaking mobile width
@@ -107,7 +108,7 @@ export default function App() {
 
         <div className="flex items-center justify-center mb-8 z-10">
           <div className="w-44 h-44 rounded-full overflow-hidden border-4 border-cyan-400/30 shadow-2xl">
-            <img src="/Vishal.jpeg" alt="Vishal Trivedi" className="w-full h-full object-cover" />
+            <img src={profileImage} alt="Vishal Trivedi" className="w-full h-full object-cover" />
           </div>
         </div>
 
@@ -134,7 +135,7 @@ export default function App() {
             <div className="mb-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <h3 className={`text-xl sm:text-2xl font-bold transition-colors ${theme.heading}`}>Full Stack Developer</h3>
               <span className={`font-mono text-xs sm:text-sm self-start sm:self-auto px-3 py-1 rounded-full border transition-colors ${isDark ? 'bg-cyan-950/30 text-cyan-400 border-cyan-900/50' : 'bg-cyan-50 text-cyan-700 border-cyan-200'}`}>
-                2022 - Present
+                2023 - Present
               </span>
             </div>
             <div className={`text-base sm:text-lg font-medium mb-6 transition-colors ${theme.muted}`}>Technosys Services Pvt. Ltd.</div>
